@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Depoimentos — Restaurante M&M</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    :root{--bg:#0b0b0b;--gold:#cfa43b;--muted:#d6cfc6}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Poppins',sans-serif;background:linear-gradient(180deg,var(--bg),#070707);color:#fff}
+    header{background:rgba(0,0,0,0.6);position:sticky;top:0;z-index:50}
+    .container{max-width:1150px;margin:0 auto;padding:0 20px}
+    .top{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{color:var(--gold);font-weight:700}
+    nav a{color:var(--muted);margin-left:18px;text-decoration:none;font-weight:600}
+    main{padding:80px 20px}
+    h1{color:var(--gold);margin-bottom:6px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:22px}
+    .quote{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.12));padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .quote p{font-style:italic;color:#e9e1d9}
+    .quote h5{color:var(--gold);margin-top:12px}
+    footer{background:#070707;padding:26px 0;color:var(--muted);border-top:1px solid rgba(255,255,255,0.03)}
+    .whatsapp{position:fixed;right:20px;bottom:20px;background:#25D366;width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,0.45);z-index:60}
+    .whatsapp i{color:#fff;font-size:22px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container top">
+      <div class="brand">Restaurante M&M</div>
+      <nav>
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="cardapio.html">Cardápio</a>
+        <a href="depoimento.html">Depoimentos</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>O que nossos clientes dizem</h1>
+    <p style="color:#cfc6bf;max-width:900px">Feedback real de clientes que já provaram nossos pratos e voltaram por mais — pequenos relatos que mostram confiança e carinho.</p>
+
+    <div class="grid">
+      <div class="quote">
+        <p>"Comida como da casa da minha avó — tempero perfeito e porções generosas. Ambiente acolhedor e atendimento impecável."</p>
+        <h5>— Juliana M.</h5>
+      </div>
+
+      <div class="quote">
+        <p>"Almocei aqui durante a semana e me surpreendi: pratos frescos, sabor caseiro e ótima apresentação. Recomendo o filé à parmegiana."</p>
+        <h5>— Rafael C.</h5>
+      </div>
+
+      <div class="quote">
+        <p>"Feijoada de sábado é sensacional — bem servida e com todos os acompanhamentos. Atendimento rápido e simpático."</p>
+        <h5>— Ana L.</h5>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap">
+      <div style="color:var(--gold);font-weight:700">Restaurante M&M</div>
+      <div style="color:var(--muted)">© 2025 • Avenida Brigadeiro Manoel Rodrigues Jordão, 1761 — CEP 06433-010</div>
+    </div>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/5511964325679?text=Olá!%20Quero%20fazer%20uma%20reserva%20ou%20pedido." target="_blank" aria-label="WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+</body>
+</html>

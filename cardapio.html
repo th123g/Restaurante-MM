@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Cardápio — Restaurante M&M</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    :root{--bg:#0b0b0b;--gold:#cfa43b;--red:#b3261e;--muted:#d6cfc6;--panel:rgba(255,255,255,0.02)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Poppins',sans-serif;background:linear-gradient(180deg,var(--bg),#070707);color:#fff}
+    header{background:rgba(0,0,0,0.6);position:sticky;top:0;z-index:50}
+    .container{max-width:1150px;margin:0 auto;padding:0 20px}
+    .top{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{color:var(--gold);font-weight:700}
+    nav a{color:var(--muted);margin-left:18px;text-decoration:none;font-weight:600}
+    main{padding:80px 20px}
+    h1{color:var(--gold);margin-bottom:6px}
+    .tabs{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+    .tab-btn{background:transparent;border:1px solid rgba(255,255,255,0.04);padding:10px 14px;border-radius:12px;color:var(--muted);cursor:pointer}
+    .tab-btn.active{background:linear-gradient(90deg, rgba(207,164,59,0.12), rgba(179,60,60,0.02));border-color:rgba(207,164,59,0.25);color:#fff}
+    .menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:28px}
+    .dish{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.12));padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .dish img{width:100%;height:265px;object-fit:cover;border-radius:10px;margin-bottom:10px}
+    .dish h4{color:var(--gold);margin:6px 0}
+    .price{color:var(--red);font-weight:700}
+    .label{color:var(--muted);font-size:0.95rem;margin-bottom:8px}
+    .beverages{margin-top:26px;padding:14px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(0,0,0,0.06));border:1px solid rgba(255,255,255,0.03)}
+    .note{color:#cfc6bf;font-size:0.95rem;margin-top:10px}
+    footer{background:#070707;padding:26px 0;color:var(--muted);border-top:1px solid rgba(255,255,255,0.03)}
+    .whatsapp{position:fixed;right:20px;bottom:20px;background:#25D366;width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,0.45);z-index:60}
+    .whatsapp i{color:#fff;font-size:22px}
+    @media(max-width:720px){.tabs{justify-content:center}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container top">
+      <div class="brand">Restaurante M&M</div>
+      <nav>
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="cardapio.html">Cardápio</a>
+        <a href="depoimento.html">Depoimentos</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:36px">
+    <h1>Cardápio Semanal</h1>
+ 
+
+    <!-- tabs -->
+    <div class="tabs" role="tablist" aria-label="Dias da semana">
+      <button class="tab-btn active" data-day="segunda">Segunda</button>
+      <button class="tab-btn" data-day="terca">Terça</button>
+      <button class="tab-btn" data-day="quarta">Quarta</button>
+      <button class="tab-btn" data-day="quinta">Quinta</button>
+      <button class="tab-btn" data-day="sexta">Sexta</button>
+      <button class="tab-btn" data-day="sabado">Sábado</button>
+    </div>
+
+    <!-- content container -->
+    <div id="menuContent">
+
+      <!-- Segunda -->
+      <div class="menu-day" id="segunda">
+        <div class="menu-grid">
+          <!-- list each dish: image, title, description, price placeholder -->
+          <div class="dish">
+            <img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.50.46.jpeg" alt="Filé de Frango">
+            <h4>Filé de Frango</h4>
+            <p class="label">Grelhado, acompanha arroz e pure </p>
+            <div class="price">R$20,00 </div>
+          </div>
+
+          <div class="dish">
+            <img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.50.45 (2).jpeg" alt="Linguiça">
+            <h4>Linguiça</h4>
+            <p class="label">Linguiça suculenta grelhada</p>
+            <div class="price">R$20,00</div>
+          </div>
+
+          <div class="dish">
+            <img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.50.46 (1).jpeg" alt="Bisteca">
+            <h4>Bisteca</h4>
+            <p class="label">Bisteca suculenta, porção generosa</p>
+            <div class="price">R$20,00</div>
+          </div>
+
+          <div class="dish">
+            <img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.51 (1).jpeg" alt="Costela com Mandioca">
+            <h4>Costela com Mandioca</h4>
+            <p class="label">Costela cozida lentamente com mandioca macia</p>
+            <div class="price">R$23,00</div>
+          </div>
+
+          <div class="dish">
+            <img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.48.jpeg" alt="Contra Filé">
+            <h4>Contra Filé</h4>
+            <p class="label">Corte macio, grelhado ao ponto</p>
+            <div class="price">R$30,00</div>
+          </div>
+
+          <div class="dish">
+            <img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.51.jpeg" alt="Parmegiana">
+            <h4>Parmegiana</h4>
+            <p class="label"> Filé à parmegiana, queijo gratinado</p>
+            <div class="price">R$29,00</div>
+          </div>
+
+          <div class="dish">
+            <img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.54.jpeg" alt="Calabresa">
+            <h4>Calabresa</h4>
+            <p class="label">Calabresa acebolada</p>
+            <div class="price">R$20,00</div>
+          </div>
+
+          <div class="dish">
+            <img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.48 (1).jpeg" alt="Fígado">
+            <h4>Fígado</h4>
+            <p class="label">Fígado acebolado, suculento</p>
+            <div class="price">R$20,00</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Terça -->
+      <div class="menu-day" id="terca" style="display:none">
+        <div class="menu-grid">
+          <!-- Terça: igual à segunda, mas substitui costela com mandioca por strogonoff e picadinho -->
+          <!-- keep filé de frango, linguiça, bisteca, contra filé, parmegiana, calabresa, fígado, strogonoff, picadinho -->
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.50.46.jpeg" alt="Filé de Frango"><h4>Filé de Frango</h4><p class="label">Grelhado, acompanha arroz e pure </p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.50.45 (2).jpeg" alt="Linguiça"><h4>Linguiça</h4><p class="label">Linguiça suculenta grelhada</p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.50.46 (1).jpeg" alt="Bisteca"><h4>Bisteca</h4><p class="label">Bisteca suculenta, porção generosa</p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.48.jpeg" alt="Contra Filé"><h4>Contra Filé</h4><p class="label">Corte macio, grelhado ao ponto</p><div class="price">R$30,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.51.jpeg" alt="Parmegiana"><h4>Parmegiana</h4><p class="label">Filé à parmegiana, queijo gratinado</p><div class="price">R$29,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.54.jpeg" alt="Calabresa"><h4>Calabresa</h4><p class="label">Calabresa acebolada</p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.48 (1).jpeg" alt="Fígado"><h4>Fígado</h4><p class="label">Fígado acebolado, suculento</p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.53.jpeg" alt="Strogonoff"><h4>Strogonoff</h4><p class="label">Strogonoff cremoso de frango </p><div class="price">R$23,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.50.45 (3).jpeg" alt="Picadinho"><h4>Picadinho</h4><p class="label">Picadinho caseiro com caldo e arroz</p><div class="price">R$23,00</div></div>
+        </div>
+      </div>
+
+      <!-- Quarta -->
+      <div class="menu-day" id="quarta" style="display:none">
+        <div class="menu-grid">
+          <!-- Quarta: trocar strogonoff e picadinho por frango ao molho e costela com mandioca -->
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.50.46.jpeg" alt="Filé de Frango"><h4>Filé de Frango</h4><p class="label">Grelhado, acompanha arroz e pure </p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.50.45 (2).jpeg" alt="Linguiça"><h4>Linguiça</h4><p class="label">Linguiça suculenta grelhada</p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.50.46 (1).jpeg" alt="Bisteca"><h4>Bisteca</h4><p class="label">Bisteca suculenta, porção generosa</p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.48.jpeg" alt="Contra Filé"><h4>Contra Filé</h4><p class="label">Corte macio, grelhado ao ponto</p><div class="price">R$30,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.51.jpeg" alt="Parmegiana"><h4>Parmegiana</h4><p class="label">Filé à parmegiana, queijo gratinado</p><div class="price">R$29,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.54.jpeg" alt="Calabresa"><h4>Calabresa</h4><p class="label">Calabresa acebolada</p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.48 (1).jpeg" alt="Fígado"><h4>Fígado</h4><p class="label">Fígado acebolado, suculento</p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 23.45.10.jpeg" alt="Frango ao Molho"><h4>Frango ao Molho</h4><p class="label">Frango ao molho caseiro</p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.51 (1).jpeg" alt="Costela com Mandioca"><h4>Costela com Mandioca</h4><p class="label">Costela cozida lentamente com mandioca macia</p><div class="price">R$23,00</div></div>
+        </div>
+      </div>
+
+      <!-- Quinta -->
+      <div class="menu-day" id="quinta" style="display:none">
+        <div class="menu-grid">
+          <!-- Quinta: tira costela e frango ao molho, coloca lasanha e frango assado -->
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.50.46.jpeg" alt="Filé de Frango"><h4>Filé de Frango</h4><p class="label">Grelhado, acompanha arroz e pure </p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.50.45 (2).jpeg" alt="Linguiça"><h4>Linguiça</h4><p class="label">Linguiça suculenta grelhada</p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.50.46 (1).jpeg" alt="Bisteca"><h4>Bisteca</h4><p class="label">Bisteca suculenta, porção generosa</p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.48.jpeg" alt="Contra Filé"><h4>Contra Filé</h4><p class="label">Corte macio, grelhado ao ponto</p><div class="price">R$30,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.51.jpeg" alt="Parmegiana"><h4>Parmegiana</h4><p class="label">Filé à parmegiana, queijo gratinado</p><div class="price">R$29,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.54.jpeg" alt="Calabresa"><h4>Calabresa</h4><p class="label">Calabresa acebolada</p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.48 (1).jpeg" alt="Fígado"><h4>Fígado</h4><p class="label">Fígado acebolado, suculento</p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 23.45.09.jpeg" alt="Lasanha"><h4>Lasanha</h4><p class="label">Lasanha caseira, molho especial e muito queijo e presunto </p><div class="price">R$29,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.52.jpeg" alt="Frango Assado"><h4>Frango Assado</h4><p class="label">Frango assado com tempero da casa</p><div class="price">R$20,00</div></div>
+        </div>
+      </div>
+
+      <!-- Sexta -->
+      <div class="menu-day" id="sexta" style="display:none">
+        <div class="menu-grid">
+          <!-- Sexta: tira lasanha e frango assado, coloca filé de merluza e costela com mandioca -->
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.50.46.jpeg" alt="Filé de Frango"><h4>Filé de Frango</h4><p class="label">Grelhado, acompanha arroz e pure </p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.50.45 (2).jpeg" alt="Linguiça"><h4>Linguiça</h4><p class="label">Linguiça suculenta grelhada</p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.50.46 (1).jpeg" alt="Bisteca"><h4>Bisteca</h4><p class="label">Bisteca suculenta, porção generosa</p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.48.jpeg" alt="Contra Filé"><h4>Contra Filé</h4><p class="label">Corte macio, grelhado ao ponto</p><div class="price">R$30,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.51.jpeg" alt="Parmegiana"><h4>Parmegiana</h4><p class="label">Filé à parmegiana, queijo gratinado</p><div class="price">R$29,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.54.jpeg" alt="Calabresa"><h4>Calabresa</h4><p class="label">Calabresa acebolada</p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.48 (1).jpeg" alt="Fígado"><h4>Fígado</h4><p class="label">Fígado acebolado, suculento</p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.52 (1).jpeg" alt="Filé de Merluza"><h4>Filé de Merluza</h4><p class="label">Merluza grelhada com toque cítrico</p><div class="price">R$29,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.51 (1).jpeg" alt="Costela com Mandioca"><h4>Costela com Mandioca</h4><p class="label">Costela cozida lentamente com mandioca macia</p><div class="price">R$23,00</div></div>
+        </div>
+      </div>
+
+      <!-- Sábado -->
+      <div class="menu-day" id="sabado" style="display:none">
+        <div class="menu-grid">
+          <!-- Sábado: tira costela e filé de merluza, coloca feijoada e picadinho -->
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.50.46.jpeg" alt="Filé de Frango"><h4>Filé de Frango</h4><p class="label">Grelhado, acompanha arroz e pure </p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.50.45 (2).jpeg" alt="Linguiça"><h4>Linguiça</h4><p class="label">Linguiça suculenta grelhada</p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.50.46 (1).jpeg" alt="Bisteca"><h4>Bisteca</h4><p class="label">Bisteca suculenta, porção generosa</p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.48.jpeg" alt="Contra Filé"><h4>Contra Filé</h4><p class="label">Corte macio, grelhado ao ponto</p><div class="price">R$30,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.51.jpeg" alt="Parmegiana"><h4>Parmegiana</h4><p class="label">Filé à parmegiana, queijo gratinado</p><div class="price">R$29,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.54.jpeg" alt="Calabresa"><h4>Calabresa</h4><p class="label">Calabresa acebolada</p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.48 (1).jpeg" alt="Fígado"><h4>Fígado</h4><p class="label">Fígado acebolado, suculento</p><div class="price">R$20,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.45.54 (1).jpeg" alt="Feijoada"><h4>Feijoada</h4><p class="label">Feijoada completa — sábado especial</p><div class="price">R$ 40,00 e 65,00</div></div>
+
+          <div class="dish"><img src="c:\Users\Breno\Downloads\WhatsApp Image 2025-11-12 at 21.50.45 (3).jpeg" alt="Picadinho"><h4>Picadinho</h4><p class="label">Picadinho caseiro com feijão e arroz</p><div class="price">R$23,00</div></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bebidas -->
+    <div class="beverages">
+      <h3 style="color:var(--gold);margin:0 0 8px">Bebidas</h3>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:8px">
+        <div style="min-width:160px;background:rgba(255,255,255,0.02);padding:10px;border-radius:10px">Água </div>
+        <div style="min-width:160px;background:rgba(255,255,255,0.02);padding:10px;border-radius:10px">Refrigerantes </div>
+        <div style="min-width:160px;background:rgba(255,255,255,0.02);padding:10px;border-radius:10px">Sucos </div>
+        <div style="min-width:160px;background:rgba(255,255,255,0.02);padding:10px;border-radius:10px">Cervejas </div>
+        <div style="min-width:160px;background:rgba(255,255,255,0.02);padding:10px;border-radius:10px">Outras </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap">
+      <div style="color:var(--gold);font-weight:700">Restaurante M&M</div>
+      <div style="color:var(--muted)">Seg–Sex: 08h–18h • Sáb: 08h–16h • Dom: Fechado • Avenida Brigadeiro Manoel Rodrigues Jordão, 1761 — CEP 06433-010</div>
+    </div>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/5511964325679?text=Olá!%20Quero%20fazer%20uma%20reserva%20ou%20saber%20o%20cardápio%20de%20hoje." target="_blank" aria-label="WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <script>
+    // Tab behavior
+    const tabs = document.querySelectorAll('.tab-btn');
+    const days = document.querySelectorAll('.menu-day');
+    tabs.forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        tabs.forEach(b=>b.classList.remove('active'));
+        btn.classList.add('active');
+        const day = btn.getAttribute('data-day');
+        days.forEach(d=>{
+          d.style.display = (d.id === day) ? 'block' : 'none';
+        });
+        // scroll to menu top on mobile
+        window.scrollTo({top: document.querySelector('main').offsetTop - 20, behavior:'smooth'});
+      });
+    });
+  </script>
+</body>
+</html>
